@@ -1,0 +1,24 @@
+{
+  "name": "opifex-honeypot-mini",
+  "version": "1.0.0",
+  "description": "OPİFEX HONEYPOT MINI - Sahte HTTP portu açıp gelen tarama botlarını ve şüpheli istekleri canlı JSONL dosyasına loglayan eğitim aracı",
+  "main": "opifex_honeypot.js",
+  "bin": {
+    "opifex-honeypot-mini": "./opifex_honeypot.js"
+  },
+  "scripts": {
+    "start": "node opifex_honeypot.js"
+  },
+  "keywords": [
+    "honeypot",
+    "security",
+    "blueteam",
+    "logging",
+    "cli",
+    "opifex"
+  ],
+  "author": "jalixreal",
+  "homepage": "https://opifex.com.tr/",
+  "license": "MIT",
+  "type": "commonjs"
+}
